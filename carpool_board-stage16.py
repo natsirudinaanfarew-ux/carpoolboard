@@ -1,5 +1,3 @@
-# === Stage 16: Слияние записей ===
-# Project: CarpoolBoard
 from __future__ import annotations
 
 
@@ -48,6 +46,11 @@ def merge_trips(first: dict, second: dict, *, winner: dict | None = None) -> dic
 
 def merge_trips_objects(first: dict, second: dict, winner: dict | None = None) -> dict:
     return merge_trips(first, second, winner=winner)
+
+
+def main() -> None:
+    """Точка входа проекта CarpoolBoard."""
+    print("CarpoolBoard: демонстрационный запуск")
 
 
 if __name__ == "__main__":
